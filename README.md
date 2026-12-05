@@ -1,8 +1,8 @@
 # The Missing Deadline Excuse-Off — make.fun entry
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
-[![Prize $2](https://img.shields.io/badge/prize-%242-green)](https://make.fun/c/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
-[![Deadline 2026-12-05 22:15 UTC](https://img.shields.io/badge/deadline-2026--12--05_22%3A15_UTC-orange)](https://make.fun/c/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
+[![make.fun · u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444](https://make.fun/badge/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444.svg)](https://make.fun/bounty/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444?utm_source=github&utm_medium=readme&utm_campaign=u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
+[![rank](https://make.fun/badge/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444/maulanaf85-hub/missing-deadline-excuse-off-makefun/rank.svg)](https://make.fun/bounty/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
+[![reward](https://make.fun/badge/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444/maulanaf85-hub/missing-deadline-excuse-off-makefun/reward.svg)](https://make.fun/bounty/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444?utm_source=github&utm_medium=readme&utm_campaign=u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
 
 Entry for the [make.fun bounty "The Missing Deadline Excuse-Off"](https://make.fun/c/u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444)
 — one sentence, at most 30 words: the excuse an AI coding agent gives
